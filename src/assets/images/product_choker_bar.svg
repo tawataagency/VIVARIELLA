@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#FAF7F2"/>
+  <circle cx="200" cy="200" r="142" fill="#F2ECE2"/>
+  <path d="M96 108C124 218 164 252 200 252C236 252 276 218 304 108" stroke="#C59B5F" stroke-width="4" stroke-linecap="round" stroke-dasharray="4 4"/>
+  <rect x="156" y="246" width="88" height="10" rx="5" fill="url(#goldBar)" stroke="#9C723C" stroke-width="1.5"/>
+  <circle cx="156" cy="251" r="4" fill="#E6C994" stroke="#9C723C" stroke-width="1.2"/>
+  <circle cx="244" cy="251" r="4" fill="#E6C994" stroke="#9C723C" stroke-width="1.2"/>
+  <circle cx="200" cy="186" r="6" fill="#D4AF72" opacity="0.25"/>
+  <defs>
+    <linearGradient id="goldBar" x1="156" y1="246" x2="244" y2="256" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EBD09B"/>
+      <stop offset="0.5" stop-color="#D4AF72"/>
+      <stop offset="1" stop-color="#B08446"/>
+    </linearGradient>
+  </defs>
+</svg>

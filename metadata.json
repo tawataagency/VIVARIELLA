@@ -1,0 +1,8 @@
+{
+  "name": "ویواریلا",
+  "description": "پیش‌نمایش فروشگاه اینترنتی ویواریلا— فروش آنلاین انواع اکسسوری، بدلیجات و زیورآلات زنانه و دخترانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#FAF7F2"/>
+  <circle cx="200" cy="204" r="136" fill="#F2ECE2"/>
+  <ellipse cx="200" cy="214" rx="74" ry="52" stroke="url(#ringGold)" stroke-width="16"/>
+  <ellipse cx="200" cy="166" rx="46" ry="28" fill="url(#signetFace)" stroke="#A67A3E" stroke-width="2.5"/>
+  <ellipse cx="200" cy="164" rx="34" ry="18" stroke="#F7E4BD" stroke-width="1.5" opacity="0.85"/>
+  <defs>
+    <linearGradient id="ringGold" x1="126" y1="162" x2="274" y2="266" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAD09D"/>
+      <stop offset="0.5" stop-color="#CFA462"/>
+      <stop offset="1" stop-color="#9E7136"/>
+    </linearGradient>
+    <linearGradient id="signetFace" x1="154" y1="138" x2="246" y2="194" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6E2B8"/>
+      <stop offset="0.55" stop-color="#D7AF6E"/>
+      <stop offset="1" stop-color="#B08446"/>
+    </linearGradient>
+  </defs>
+</svg>
